@@ -29,7 +29,6 @@ namespace LightvnTools
                 Console.WriteLine("Usage:");
                 Console.WriteLine("  Unpack: Drag and drop '.vndat' / '.mcdat' file(s) to 'LightvnTools.exe'");
                 Console.WriteLine("  Repack: Drag and drop unpacked folder to 'LightvnTools.exe'");
-                Console.ReadKey();
                 return;
             }
 
@@ -80,7 +79,6 @@ namespace LightvnTools
             }
 
             Console.WriteLine("\nDone.");
-            Console.ReadKey();
             return;
         }
 

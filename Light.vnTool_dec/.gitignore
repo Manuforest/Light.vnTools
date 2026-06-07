@@ -1,0 +1,9 @@
+.build_venv/
+build/
+dist/
+lightvn_helper/
+__pycache__/
+*.pyc
+*.spec
+_integration_test/
+_cleanup_test/

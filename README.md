@@ -24,6 +24,14 @@ Light.vnTools is an unpack/decrypt and repack/encrypt tool for game made with [L
 - Repack/Encrypt:  
   Drag and drop **unpacked folder/file(s)** to the `LightvnTools.exe`.
 
+## Light.vnTool_dec
+
+`Light.vnTool_dec` is an optional GUI helper in `Light.vnTool_dec/`.
+
+It can run the Light.vn unpack/decrypt flow first, then classify decrypted `.dec` files by real file signatures and copy/move them into folders such as `audio`, `image`, `text`, `script`, `godot`, `archive`, and `unknown`.
+
+See `Light.vnTool_dec/README.md` for usage and packaging instructions.
+
 ## Credits
 
 Thanks to [takase1121](https://github.com/takase1121 "Visit takase1121 GitHub profile") by providing proof of concept at: <https://github.com/morkt/GARbro/issues/440>
